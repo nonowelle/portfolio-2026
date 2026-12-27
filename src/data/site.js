@@ -3,7 +3,7 @@ export const site = {
   email: 'menoel888@gmail.com',
   location: 'Montréal, QC',
   github: 'https://github.com/nonowelle',
-  linkedin: 'https://www.linkedin.com/in/marie-%C3%A8ve-no%C3%ABl',
+  linkedin: 'https://www.linkedin.com/in/marie-eve-noel',
   resume: '/cv-marie-eve-noel.pdf', 
 }
 
@@ -68,15 +68,15 @@ export const projects = [
   {
     id: 'planties',
     index: '04',
-    meta: 'Personal project',
+    meta: '2027 · Personal project',
     title: 'Planties',
     description:
-      'My first full web app: a plant-tracking tool for people who are crazy about plants. Built end to end — Express and MongoDB on the back, server-rendered EJS templates and Bootstrap on the front.',
-    tags: ['Node.js', 'Express', 'MongoDB', 'EJS', 'Bootstrap'],
+      'A plant-tracking app for people who are crazy about plants: build a collection with photos, keep a private care log, and comment on what others are growing. I first built it with Express, EJS and MongoDB, then rebuilt it from scratch in Nuxt and TypeScript, with Google sign-in and a SQLite database.',
+    tags: ['Nuxt', 'Vue.js', 'TypeScript', 'Pinia', 'Nuxt UI', 'SQLite', 'Vitest'],
     image: '/images/planties.jpg',
     alt: 'Planties homepage',
-    url: 'https://planties.onrender.com/',
-    repo: 'https://github.com/nonowelle/planties',
+    url: 'https://planties-2027.vercel.app/',
+    repo: 'https://github.com/nonowelle/planties-2027',
   },
 ]
 
