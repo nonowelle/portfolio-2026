@@ -10,9 +10,9 @@ import { site } from '../data/site'
       </h2>
       <a :href="`mailto:${site.email}`" class="contact__email serif">{{ site.email }}</a>
       <div class="contact__links">
-        <a :href="site.linkedin" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a :href="site.github" target="_blank" rel="noopener">GitHub ↗</a>
-        <a :href="site.resume" target="_blank" rel="noopener">Résumé ↗</a>
+        <a :href="site.linkedin" target="_blank" rel="noopener" class="arrow-link">LinkedIn <span class="arrow-link__icon" aria-hidden="true">↗</span></a>
+        <a :href="site.github" target="_blank" rel="noopener" class="arrow-link">GitHub <span class="arrow-link__icon" aria-hidden="true">↗</span></a>
+        <a :href="site.resume" target="_blank" rel="noopener" class="arrow-link">Résumé <span class="arrow-link__icon" aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
@@ -49,12 +49,6 @@ import { site } from '../data/site'
   gap: 28px;
   font-size: 15px;
   font-weight: 500;
-}
-.contact__links a {
-  text-decoration: none;
-}
-.contact__links a:hover {
-  text-decoration: underline;
 }
 @media (max-width: 860px) {
   .contact__inner {

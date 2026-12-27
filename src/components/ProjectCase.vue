@@ -27,8 +27,8 @@ defineProps({
       </ul>
 
       <div class="case__links">
-        <a :href="project.url" target="_blank" rel="noopener">Live site ↗</a>
-        <a v-if="project.repo" :href="project.repo" target="_blank" rel="noopener">Code ↗</a>
+        <a :href="project.url" target="_blank" rel="noopener" class="arrow-link">Live site <span class="arrow-link__icon" aria-hidden="true">↗</span></a>
+        <a v-if="project.repo" :href="project.repo" target="_blank" rel="noopener" class="arrow-link">Code <span class="arrow-link__icon" aria-hidden="true">↗</span></a>
       </div>
     </div>
   </article>
@@ -96,12 +96,6 @@ defineProps({
   gap: 20px;
   font-size: 14px;
   font-weight: 500;
-}
-.case__links a {
-  text-decoration: none;
-}
-.case__links a:hover {
-  text-decoration: underline;
 }
 @media (max-width: 860px) {
   .case__title {

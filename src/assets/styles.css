@@ -133,6 +133,13 @@ p {
   background: var(--ink);
   color: var(--ground);
 }
+/* Arrow inside a button nudges right on hover */
+.btn svg {
+  transition: transform 0.2s ease;
+}
+.btn:hover svg {
+  transform: translateX(3px);
+}
 .btn--primary {
   background: var(--accent);
   border-color: var(--accent);
@@ -165,6 +172,24 @@ p {
   height: 40px;
   padding: 0 18px;
   font-size: 14px;
+}
+
+/* Text link with an arrow that nudges up and right on hover */
+.arrow-link {
+  text-decoration: none;
+}
+.arrow-link__icon {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+.arrow-link:hover .arrow-link__icon {
+  transform: translate(3px, -3px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn svg,
+  .arrow-link__icon {
+    transition: none;
+  }
 }
 
 .grid-12 {
