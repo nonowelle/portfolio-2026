@@ -40,8 +40,21 @@ export const projects = [
     repo: null,
   },
   {
-    id: 'nido',
+    id: 'planties',
     index: '02',
+    meta: '2026 · Personal project',
+    title: 'Planties',
+    description:
+      'A plant-tracking app for people who are crazy about plants: build a collection with photos, keep a private care log, and comment on what others are growing. I first built it with Express, EJS and MongoDB, then rebuilt it from scratch in Nuxt and TypeScript, with Google sign-in and a SQLite database.',
+    tags: ['Nuxt', 'Vue.js', 'TypeScript', 'Pinia', 'Nuxt UI', 'SQLite', 'Vitest'],
+    image: '/images/planties.jpg',
+    alt: 'Planties homepage',
+    url: 'https://planties-2027.vercel.app/',
+    repo: 'https://github.com/nonowelle/planties-2027',
+  },
+  {
+    id: 'nido',
+    index: '03',
     meta: '2025 · Homepage redesign',
     title: 'Nido',
     description:
@@ -54,7 +67,7 @@ export const projects = [
   },
   {
     id: 'benoit-charlie',
-    index: '03',
+    index: '04',
     meta: 'Client project',
     title: 'Benoît & Charlie',
     description:
@@ -64,19 +77,6 @@ export const projects = [
     alt: 'Benoît et Charlie wedding site',
     url: 'https://charlie-benoit-wedding-fe.onrender.com/',
     repo: 'https://github.com/nonowelle/charlie-benoit',
-  },
-  {
-    id: 'planties',
-    index: '04',
-    meta: '2027 · Personal project',
-    title: 'Planties',
-    description:
-      'A plant-tracking app for people who are crazy about plants: build a collection with photos, keep a private care log, and comment on what others are growing. I first built it with Express, EJS and MongoDB, then rebuilt it from scratch in Nuxt and TypeScript, with Google sign-in and a SQLite database.',
-    tags: ['Nuxt', 'Vue.js', 'TypeScript', 'Pinia', 'Nuxt UI', 'SQLite', 'Vitest'],
-    image: '/images/planties.jpg',
-    alt: 'Planties homepage',
-    url: 'https://planties-2027.vercel.app/',
-    repo: 'https://github.com/nonowelle/planties-2027',
   },
 ]
 
